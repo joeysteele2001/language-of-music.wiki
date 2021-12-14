@@ -2,12 +2,12 @@
 
 Our previously established measures of success for our software were as follows:
 
-* For a song library of 3 selected Japanese songs the user will be able to view each song in all three modes of our application
-  * "Just Listen" mode has lyrics with line-by-line translations and a Youtube player
-  * "Listen and Learn" mode has the same but with the addition of a randomly generated quiz at an beginner or intermediate level
-  * "Play Along" mode includes chords and lyrics, still with the line-by-line translations
-* For a song chosen by a user in any romanized language the APIs will automatically find the YouTube player, lyrics, and translations for the "Just Listen" mode
-* Our software will run on one personal computer
+  - For a song library of 3 selected Japanese songs the user will be able to view each song in all three modes of our application
+      - “Just Listen” mode has lyrics with line-by-line translations and a Youtube player
+      - “Listen and Learn” mode has the same but with the addition of a randomly generated quiz at an beginner or intermediate level
+      - “Play Along” mode includes chords and lyrics, still with the line-by-line translations
+  - For a song chosen by a user in any romanized language the APIs will automatically find the YouTube player, lyrics, and translations for the “Just Listen” mode
+  - Our software will run on one personal computer
 
 Using these goals as a basis we can evaluate our project to be an overall success.
 Our application includes three Japanese language songs that function in the three modes outlined above.

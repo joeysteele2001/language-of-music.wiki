@@ -7,7 +7,7 @@ Cantio is divided into a front end and a small back end.
 The majority of the code implemented is part of the front end, while the back end serves as a means of obtaining lyrics.
 The front end user interface is written fully using the React framework.
 The user interface is supplemented by a number of utility functions and type definitions to transform and represent all the data the app handles.
-The front end obtains its data primarily from two sources: pre-bundled JSON files for "high-quality" translations and chords, and APIs for user-added songs.
+The front end obtains its data primarily from two sources: pre-bundled JSON files for “high-quality” translations and chords, and APIs for user-added songs.
 The back end is written in Python using the Flask library.
 It scrapes lyrics for songs from Genius.
 
@@ -17,15 +17,15 @@ It scrapes lyrics for songs from Genius.
 
 Running the software requires the following to be installed:
 
-* Python 3.9+
-* NPM
+  - Python 3.9+
+  - NPM
 
 The Python backend requires the following dependencies to be installed:
 
-* `flask`
-* `flask_cors`
-* `bs4`
-* `requests`
+  - `flask`
+  - `flask_cors`
+  - `bs4`
+  - `requests`
 
 NPM can automatically install all the (*numerous*) dependencies needed for the front end.
 
@@ -44,7 +44,7 @@ Components are small, reusable pieces that are composed to build complex interfa
 JSX is an extension to Javascript that enables building instances of components in a declarative manner similar to HTML.
 In short, without JSX, building a simple header element would require the following code:
 
-```js
+``` js
 React.createElement(
   'h1', 
   {className:'title'}, 
@@ -54,7 +54,7 @@ React.createElement(
 
 The equivalent in JSX is:
 
-```jsx
+``` jsx
 <h1 className='title'>
   Hello world
 </h1>
@@ -82,7 +82,7 @@ Small components in this directory are composed inside larger ones to form a com
 Components obtain much of their data by (indirectly) communicating with our backend and APIs.
 The `back` directory contains the functions that accomplish this.
 These are all `async` functions, which means they do not block the rest of the program from running while they are loading data.
-Consequently, these functions don't directly return the information requested---instead, they return a `Promise`, which "promises" to eventually resolve to the data that was requested.
+Consequently, these functions don’t directly return the information requested—instead, they return a `Promise`, which “promises” to eventually resolve to the data that was requested.
 Multiple functions are defined in `back`, both to reduce the complexity of the individual functions, and to enable loading only the data that is needed at a given time.
 Upon adding a song to the library, only its metadata is retrieved.
 The lyrics and translation are not loaded until the song is opened.
@@ -91,7 +91,7 @@ Finally, `util` contains a mixture of type definitions and functions.
 The type definitions clearly define (both to the programmer and the Typescript compiler) the kinds of data used throughout the app.
 For example, the file `song.ts` contains the following type:
 
-```ts
+``` ts
 type SongMetadata = {
     genius: GeniusInfo,
     videoId: string,
@@ -105,13 +105,13 @@ type SongMetadata = {
 
 This declares that any variable with type `SongMetadata` will be an object containing fields such as `title` and `videoId`.
 It also declares that `artist` and `thumbnailUrl` are *optional* fields.
-By declaring the type as such, the Typescript compiler will require the programmer to explicitly check if a given song metadata object has an `artist` defined, thereby eliminating potential "undefined" errors that could otherwise appear in the final app.
+By declaring the type as such, the Typescript compiler will require the programmer to explicitly check if a given song metadata object has an `artist` defined, thereby eliminating potential “undefined” errors that could otherwise appear in the final app.
 
 ### Installation and Usage
 
 **Note: these instructions assume you have the software and dependencies specified in [Requirements](requirements).**
 
-To install the front end's dependencies, navigate to `app` in a terminal.
+To install the front end’s dependencies, navigate to `app` in a terminal.
 Then run `npm install`.
 Wait for everything to install.
 
@@ -120,7 +120,7 @@ Next, you need to generate API keys for Genius, Microsoft Translate, and YouTube
 Create a file called `config.ts` in `app/components`.
 Paste the following into `config.ts`:
 
-```ts
+``` ts
 const config = {
   TRANSLATE_API_KEY: '',
   GENIUS_API_KEY: '',
@@ -136,7 +136,7 @@ To execute this code, two terminals are used to simultaneously run the front end
 Direct both terminals to the `app` folder using the `cd` command.
 Then, on one, run `python3 -m flask run`.
 On the other, run `npm start`.
-To open the app, open the URL specified by NPM (usually [http://localhost:3000](http://localhost:3000)) in your preferred browser.
+To open the app, open the URL specified by NPM (usually <http://localhost:3000>) in your preferred browser.
 
 ### Limitations
 
@@ -164,9 +164,9 @@ When Cantio is first loaded, the song library displays all songs that are loaded
 ![The Song Library page on first load.](images/ex1.png)
 
 When a song in the library is clicked, its corresponding song page should appear.
-For "Yoru ni Kakeru", this appears as so:
+For “Yoru ni Kakeru”, this appears as so:
 
-![Song Page for "Yoru ni Kakeru".](images/ex2.png)
+![Song Page for “Yoru ni Kakeru”.](images/ex2.png)
 
 You can see here that the YouTube Player is available on the top of the page and can be used to control the song playback.
 Meanwhile, the lyrics and the side-by-side translation are displayed below.
@@ -190,4 +190,4 @@ While the app is searching for the song, a loading icon is displayed in its plac
 
 ![Searching for a new song.](images/ex8.png)
 
-![The new song has been found and loaded. Note that we cannot detect language automatically, so its language is marked as "unknown".](images/ex9.png)
+![The new song has been found and loaded. Note that we cannot detect language automatically, so its language is marked as “unknown”.](images/ex9.png)
