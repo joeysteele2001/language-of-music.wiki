@@ -159,35 +159,35 @@ Lastly, the application also provides the chords for select songs for musicians 
 
 ## Examples
 
-When Cantio is first loaded, the song library displays all songs that are loaded (see Figure \ref{fig:songlib}).
+When Cantio is first loaded, the song library displays all songs that are loaded:
 
-![The Song Library page on first load.](images/ex1.png){#fig:songlib}
+![The Song Library page on first load.](images/ex1.png)
 
 When a song in the library is clicked, its corresponding song page should appear.
-For "Yoru ni Kakeru", this appears as in Figure \ref{fig:yoru-page}.
+For "Yoru ni Kakeru", this appears as so:
 
-![Song Page for "Yoru ni Kakeru".](images/ex2.png){#fig:yoru-page}
+![Song Page for "Yoru ni Kakeru".](images/ex2.png)
 
 You can see here that the YouTube Player is available on the top of the page and can be used to control the song playback.
 Meanwhile, the lyrics and the side-by-side translation are displayed below.
-When the chord toggle is also clicked it then looks like Figure \ref{fig:chords}, providing chords for a musician to play along.
+When the chord toggle is also clicked it then looks like so, providing chords for a musician to play along:
 
-![Song Page with chords enabled.](images/ex3.png){#fig:chords}
+![Song Page with chords enabled.](images/ex3.png)
 
-Then, when the mode is switched to Listen & Learn and the Take Quiz button is clicked, users are taken to the screen below with a randomized 5-question quiz (shown in Figure \ref{fig:quiz}).
-Answer choices either flash green if correct (Figure \ref{fig:quiz-correct}), or red if incorrect (Figure \ref{fig:quiz-wrong}) and users attempt the question until they get it right.
+Then, when the mode is switched to Listen & Learn and the Take Quiz button is clicked, users are taken to the screen below with a randomized 5-question quiz.
+Answer choices either flash green if correct, or red if incorrect and users attempt the question until they get it right.
 
-![Song Page in Quiz mode.](images/ex4.png){#fig:quiz}
+![Song Page in Quiz mode.](images/ex4.png)
 
-![Quiz Page upon choosing a correct answer.](images/ex5.png){#fig:quiz-correct}
+![Quiz Page upon choosing a correct answer.](images/ex5.png)
 
-![Quiz Page upon choosing an incorrect answer.](images/ex6.png){#fig:quiz-wrong}
+![Quiz Page upon choosing an incorrect answer.](images/ex6.png)
 
-To add any song to the song library, users type the name of the song in the search bar (see Figure \ref{fig:searchbar}).
-While the app is searching for the song, a loading icon is displayed in its place until the song is populated into the library (see Figures \ref{fig:searching}, \ref{fig:found}).
+To add any song to the song library, users type the name of the song in the search bar.
+While the app is searching for the song, a loading icon is displayed in its place until the song is populated into the library.
 
-![Adding a song to the library with the search bar.](images/ex7.png){#fig:searchbar}
+![Adding a song to the library with the search bar.](images/ex7.png)
 
-![Searching for a new song.](images/ex8.png){#fig:searching}
+![Searching for a new song.](images/ex8.png)
 
-![The new song has been found and loaded. Note that we cannot detect language automatically, so its language is marked as "unknown".](images/ex9.png){#fig:found}
+![The new song has been found and loaded. Note that we cannot detect language automatically, so its language is marked as "unknown".](images/ex9.png)
