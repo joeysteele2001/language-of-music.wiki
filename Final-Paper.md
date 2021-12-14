@@ -3,7 +3,7 @@
 This wiki contains the parts of our final paper.
 You can browse the outline of our paper on this page and on the sidebar.
 
-1. [[Introduction to Context|01-intro-to-context]]
+1. [[Introduction to Context|01-Introduction-to-Context]]
 2. [[Motivation|02-motivation]]
 3. [[Applications|03-applications]]
 4. [[Related Work and Demonstration of Need|04-related]]
