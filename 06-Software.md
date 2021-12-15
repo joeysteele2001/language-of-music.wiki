@@ -109,7 +109,7 @@ By declaring the type as such, the Typescript compiler will require the programm
 
 ### Installation and Usage
 
-**Note: these instructions assume you have the software and dependencies specified in [Requirements](requirements).**
+**Note: these instructions assume you have the software and dependencies specified in [Requirements](#requirements).**
 
 To install the front end’s dependencies, navigate to `app` in a terminal.
 Then run `npm install`.
